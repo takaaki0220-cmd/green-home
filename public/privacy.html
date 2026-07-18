@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>プライバシーポリシー｜グリーンホーム</title>
+<meta name="description" content="住宅型有料老人ホーム『グリーンホーム』(運営: 有限会社タウンボイス) のプライバシーポリシー。お問い合わせフォーム等を通じて取得する個人情報の取り扱いについてご案内します。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --green-900:#2c5d4f;
+    --green-800:#4a8772;
+    --green-600:#7eb19a;
+    --green-100:#e0eee7;
+    --wood-900:#6b4a30;
+    --wood-700:#b07a48;
+    --wood-500:#c89968;
+    --beige-200:#ebe2cc;
+    --beige-100:#f0e8d4;
+    --kinari:#f6f0e0;
+    --kinari-d:#ede4cc;
+    --green-cta:#5fa089;
+    --green-cta-dark:#4d8a76;
+    --ink:#2a2620;
+    --ink-soft:#5e554a;
+    --line:#d8cbab;
+    --warn:#a3402a;
+
+    --max:1180px;
+    --pad-x: clamp(20px, 4vw, 40px);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--kinari);
+    color:var(--ink);
+    font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+    font-size:18px;
+    line-height:1.95;
+    font-feature-settings:"palt";
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,h5{
+    font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;
+    color:var(--green-900);
+    font-weight:900;
+    letter-spacing:.04em;
+    line-height:1.45;
+    margin:0;
+  }
+  p{margin:0; text-wrap:pretty}
+  a{color:var(--green-800); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max); margin-inline:auto; padding-inline:var(--pad-x)}
+
+  /* ====== Top bar ====== */
+  .topbar{
+    background:var(--green-800);
+    color:#fff;
+    font-size:14px;
+    border-bottom:3px solid var(--wood-700);
+  }
+  .topbar .wrap{
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding-block:10px;
+  }
+  .topbar .info{display:flex; gap:22px; flex-wrap:wrap}
+  .topbar .info b{font-weight:700; letter-spacing:.04em}
+
+  /* ====== Header ====== */
+  header.nav{
+    position:sticky; top:0; z-index:50;
+    background:var(--kinari);
+    border-bottom:2px solid var(--green-800);
+  }
+  header.nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-block:14px;
+  }
+  .brand{display:flex; align-items:center; gap:14px; text-decoration:none}
+  .brand:hover{text-decoration:none}
+  .signboard{
+    background:var(--green-800);
+    color:#fff;
+    padding:8px 16px;
+    border:2px solid var(--green-900);
+    box-shadow: 0 4px 14px rgba(74, 135, 114, 0.18), 0 2px 4px rgba(107, 74, 48, 0.08);
+    font-weight:900;
+    font-size:18px;
+    letter-spacing:.08em;
+    line-height:1.2;
+    display:inline-flex; flex-direction:column; align-items:center;
+    text-align:center;
+  }
+  .signboard .top{
+    font-size:10px;
+    font-weight:500;
+    letter-spacing:.18em;
+    color:var(--green-100);
+    margin-bottom:2px;
+  }
+  .brand .corp{
+    font-size:12px;
+    color:var(--ink-soft);
+    letter-spacing:.1em;
+    line-height:1.4;
+  }
+  .brand .corp b{display:block; color:var(--green-900); font-size:13px; font-weight:700; letter-spacing:.06em}
+
+  nav.primary{display:flex; gap:6px; align-items:center}
+  nav.primary a{
+    color:var(--ink);
+    font-size:15px;
+    font-weight:500;
+    padding:10px 14px;
+  }
+  nav.primary a:hover{
+    color:var(--green-800);
+    background:var(--beige-100);
+    text-decoration:none;
+  }
+  .nav-cta{
+    background:var(--green-cta) !important;
+    color:#fff !important;
+    padding:12px 20px !important;
+    font-weight:700 !important;
+    margin-left:8px;
+    border:2px solid var(--green-cta-dark);
+    box-shadow: 0 6px 16px rgba(74, 135, 114, 0.25), 0 2px 4px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .nav-cta:hover{background:var(--green-cta-dark) !important; text-decoration:none !important}
+  .menu-toggle{display:none; background:none; border:0; cursor:pointer; padding:8px; color:var(--green-900)}
+  .menu-toggle svg{width:28px; height:28px}
+
+  /* ====== Page banner ====== */
+  .page-banner{
+    background:
+      linear-gradient(180deg, var(--kinari) 0%, var(--beige-100) 100%);
+    border-bottom:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+    padding-block: clamp(48px, 7vw, 80px);
+  }
+  .page-banner::before{
+    content:"";
+    position:absolute; left:0; right:0; bottom:0;
+    height:12px;
+    background:
+      repeating-linear-gradient(90deg,
+        var(--wood-700) 0 4px,
+        var(--wood-900) 4px 6px,
+        var(--wood-700) 6px 11px);
+    opacity:.85;
+  }
+  .crumbs{
+    font-size:13px;
+    color:var(--ink-soft);
+    letter-spacing:.06em;
+    margin-bottom:18px;
+  }
+  .crumbs a{color:var(--ink-soft)}
+  .crumbs .sep{margin:0 8px; color:var(--line)}
+  .crumbs .cur{color:var(--green-900); font-weight:700}
+  .page-banner .tag-line{
+    display:inline-block;
+    background:var(--green-800);
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.18em;
+    padding:5px 12px;
+    margin-bottom:18px;
+  }
+  .page-banner h1{
+    font-size: clamp(28px, 4vw, 42px);
+    color:var(--green-900);
+    line-height:1.4;
+    margin-bottom:18px;
+  }
+  .page-banner h1 .mark{
+    background:linear-gradient(transparent 60%, var(--beige-200) 60%);
+    padding:0 4px;
+  }
+  .page-banner .lead{
+    font-size:16.5px;
+    color:var(--ink);
+    line-height:2;
+    max-width:48ch;
+  }
+
+  /* ====== Privacy article ====== */
+  .privacy{padding-block: clamp(56px, 7vw, 88px)}
+  .privacy .wrap{max-width: 800px; padding-inline: var(--pad-x)}
+  .privacy .preamble{
+    font-size:17px;
+    line-height:2;
+    color:var(--ink);
+    margin-bottom:32px;
+  }
+  .privacy .preamble p + p{margin-top:18px}
+  .privacy article{
+    margin-top:48px;
+    padding-top:32px;
+    border-top:1px solid var(--line);
+  }
+  .privacy article:first-of-type{
+    margin-top:24px;
+    padding-top:0;
+    border-top:0;
+  }
+  .privacy h2{
+    display:flex;
+    align-items:baseline;
+    gap:18px;
+    margin-bottom:22px;
+    font-size:22px;
+    font-weight:700;
+    color:var(--green-900);
+    line-height:1.5;
+    letter-spacing:.02em;
+  }
+  .privacy h2 .ch-num{
+    font-family:"Zen Kaku Gothic New",sans-serif;
+    color:var(--green-800);
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.18em;
+    flex-shrink:0;
+    padding-top:2px;
+  }
+  .privacy h2 .ch-title{
+    font-weight:700;
+    flex:1;
+  }
+  .privacy p{
+    font-size:17px;
+    line-height:2;
+    color:var(--ink);
+    margin-bottom:18px;
+  }
+  .privacy p:last-child{margin-bottom:0}
+  .privacy ul{
+    margin: 0 0 18px;
+    padding-left: 1.4em;
+    font-size:17px;
+    line-height:2;
+    color:var(--ink);
+  }
+  .privacy ul li{
+    margin-bottom:6px;
+  }
+  .privacy ul li::marker{
+    color: var(--green-800);
+  }
+  .privacy strong{
+    font-weight:700;
+    color:var(--green-900);
+    border-bottom:1px solid var(--green-600);
+    padding-bottom:1px;
+  }
+  .privacy .ext{
+    word-break: break-all;
+  }
+
+  /* ====== Contact box (chapter 9) ====== */
+  .contact-box{
+    margin-top:18px;
+    background:var(--kinari-d);
+    border:1.5px solid var(--line);
+    border-left:5px solid var(--green-800);
+    padding: 22px 26px;
+    line-height:2;
+    font-size:16.5px;
+  }
+  .contact-box b{
+    display:block;
+    color:var(--green-900);
+    font-weight:700;
+    font-size:17px;
+    margin-bottom:6px;
+    letter-spacing:.04em;
+  }
+  .contact-box .row{
+    color:var(--ink);
+  }
+
+  /* ====== Footnote / back link ====== */
+  .privacy .enacted{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px dashed var(--line);
+    text-align:right;
+    font-size:14.5px;
+    color:var(--ink-soft);
+    letter-spacing:.06em;
+  }
+  .back-link{
+    margin-top:36px;
+    text-align:center;
+  }
+  .back-link a{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--green-800);
+    font-size:15.5px;
+    font-weight:700;
+    padding: 12px 22px;
+    border:1.5px solid var(--green-800);
+    background:#fff;
+    transition: all 0.2s ease;
+  }
+  .back-link a:hover{
+    background:var(--green-800);
+    color:#fff;
+    text-decoration:none;
+  }
+
+  /* ====== Footer ====== */
+  footer{
+    background:var(--green-900);
+    color:rgba(255,255,255,.78);
+    padding-block: 48px 20px;
+    font-size:14px;
+    border-top:4px solid var(--wood-700);
+  }
+  footer .wrap{display:grid; grid-template-columns: 1.4fr 1fr 1fr; gap:40px}
+  footer h5{
+    font-size:13px;
+    letter-spacing:.16em;
+    color:#fff;
+    margin: 0 0 16px;
+    font-weight:700;
+    border-bottom:1px solid rgba(255,255,255,.18);
+    padding-bottom:10px;
+  }
+  footer .col p{line-height:1.95; color:rgba(255,255,255,.7); font-size:14px}
+  footer ul{list-style:none; padding:0; margin:0; display:grid; gap:8px}
+  footer ul a{color:rgba(255,255,255,.78); font-size:14px}
+  footer ul a:hover{color:#fff}
+  footer .legal{
+    grid-column: 1 / -1;
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:18px;
+    margin-top:20px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:12.5px;
+    color:rgba(255,255,255,.55);
+  }
+
+  /* ====== Responsive ====== */
+  @media (max-width: 900px){
+    body{font-size:17px}
+    footer .wrap{grid-template-columns:1fr 1fr}
+    .topbar .info{display:none}
+    nav.primary{
+      display:none;
+      position:absolute; top:100%; left:0; right:0;
+      flex-direction:column; gap:0;
+      background:var(--kinari);
+      border-top:2px solid var(--green-800);
+      padding:8px 0;
+    }
+    nav.primary.open{display:flex}
+    nav.primary a{padding:14px 24px; width:100%; border-bottom:1px solid var(--line)}
+    nav.primary .nav-cta{margin:8px 24px; text-align:center; border-bottom:0}
+    .menu-toggle{display:block}
+    header.nav .wrap{position:relative}
+  }
+  @media (max-width: 640px){
+    .privacy h2{
+      gap:0;
+      flex-direction:column;
+      align-items:flex-start;
+    }
+    .privacy h2 .ch-num{
+      margin-bottom:6px;
+    }
+    .privacy p, .privacy ul{font-size:16px}
+    .privacy .preamble{font-size:16px}
+    .contact-box{padding:18px 20px; font-size:15.5px}
+  }
+  @media (max-width: 540px){
+    footer .wrap{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="info">
+      <span>📍 <b>三重県桑名市矢田413番地1</b></span>
+      <span>📞 <b>0594-24-0760</b>(9:00–18:00)</span>
+    </div>
+    <span style="opacity:.85; font-size:13px">運営: 有限会社タウンボイス</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="signboard" aria-hidden="true">
+        <span class="top">有料老人ホーム</span>
+        グリーンホーム
+      </span>
+      <span class="corp">
+        <b>有限会社タウンボイス</b>
+        三重県桑名市 / 創業 2011年
+      </span>
+    </a>
+    <button class="menu-toggle" aria-label="メニュー" onclick="document.querySelector('nav.primary').classList.toggle('open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+    </button>
+    <nav class="primary">
+      <a href="index.html#features">特徴</a>
+      <a href="index.html#service">サービス</a>
+      <a href="index.html#related">関連サービス</a>
+      <a href="index.html#price">料金</a>
+      <a href="index.html#flow">ご相談の流れ</a>
+      <a href="index.html#company">会社概要</a>
+      <a href="index.html#contact" class="nav-cta">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <div class="wrap">
+    <div class="crumbs">
+      <a href="index.html">トップ</a>
+      <span class="sep">/</span>
+      <span class="cur">プライバシーポリシー</span>
+    </div>
+    <span class="tag-line">PRIVACY POLICY</span>
+    <h1><span class="mark">プライバシーポリシー</span></h1>
+    <p class="lead">大切な個人情報を、きちんとお預かりするために。</p>
+  </div>
+</section>
+
+<!-- PRIVACY BODY -->
+<section class="privacy">
+  <div class="wrap">
+
+    <div class="preamble">
+      <p>有限会社タウンボイス(以下「当社」といいます)は、当社が運営する住宅型有料老人ホーム「グリーンホーム」のホームページ(以下「本サイト」といいます)を通じて取得する個人情報について、以下のとおり取り扱います。</p>
+      <p>ご相談いただく方の多くは、ご家族のこれからを真剣に考えていらっしゃる方々です。お預かりする情報の重みを理解し、誠実に取り扱うことをお約束いたします。</p>
+    </div>
+
+    <article>
+      <h2><span class="ch-num">01</span><span class="ch-title">個人情報の定義</span></h2>
+      <p>本ポリシーにおいて「個人情報」とは、個人情報の保護に関する法律(個人情報保護法)第2条第1項に定める個人情報、すなわち、生存する個人に関する情報であって、氏名、住所、電話番号、メールアドレスその他の記述等により特定の個人を識別することができるものをいいます。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">02</span><span class="ch-title">取得する個人情報</span></h2>
+      <p>当社は、本サイトのお問い合わせフォームを通じて、以下の情報を取得いたします。</p>
+      <ul>
+        <li>お名前</li>
+        <li>お電話番号</li>
+        <li>メールアドレス</li>
+        <li>ご希望の連絡方法・ご連絡可能な時間帯</li>
+        <li>お問い合わせ種別</li>
+        <li>ご入居希望時期</li>
+        <li>ご相談内容・ご質問</li>
+      </ul>
+      <p>これらの情報は、お問い合わせいただく方ご自身が、フォームに任意でご記入いただくものです。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">03</span><span class="ch-title">利用目的</span></h2>
+      <p>取得した個人情報は、以下の目的のために利用いたします。</p>
+      <ul>
+        <li>お問い合わせ・ご相談への対応およびご回答</li>
+        <li>ご見学・ご相談に関するご連絡および日程調整</li>
+        <li>過去のご相談履歴を踏まえた、継続的なご対応・サポート</li>
+        <li>サービス改善のための内部分析(個人を特定しない形での集計)</li>
+      </ul>
+      <p>上記以外の目的に利用する場合は、あらかじめご本人の同意をいただきます。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">04</span><span class="ch-title">保管期間</span></h2>
+      <p>取得した個人情報は、利用目的の達成に必要な期間において適切に保管いたします。</p>
+      <p>介護サービスの性質上、ご相談から実際のご入居までに長期間を要するケースや、一度ご相談いただいた後に再度ご連絡をいただくケースがございます。こうした継続的なご対応のため、お問い合わせ情報は一定期間保管させていただきますが、利用目的が達成され、保管の必要性がなくなった情報については、適切な方法により消去いたします。</p>
+      <p>ご本人より削除のご要望があった場合は、速やかに対応いたします(後述「7. ご本人による開示・訂正・削除等のご請求」をご参照ください)。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">05</span><span class="ch-title">第三者への提供</span></h2>
+      <p>当社は、取得した個人情報を、<strong>ご本人の同意なく第三者に提供することはいたしません</strong>。</p>
+      <p>ただし、以下の場合はこの限りではありません。</p>
+      <ul>
+        <li>ご本人の同意がある場合</li>
+        <li>法令に基づく場合</li>
+        <li>人の生命、身体または財産の保護のために必要な場合であって、ご本人の同意を得ることが困難な場合</li>
+        <li>国の機関、地方公共団体またはその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合</li>
+      </ul>
+      <p>なお、ご相談の過程において、ご本人のご希望・ご同意のもとに、ケアマネジャー、地域包括支援センター、医療機関、ご家族その他の関係者と必要な情報を共有することがあります。この場合は、共有する範囲・内容についてご本人にご確認の上で対応いたします。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">06</span><span class="ch-title">業務委託先について</span></h2>
+      <p>当社は、お問い合わせフォームの運用にあたり、Google LLCが提供するGoogleフォーム、Googleスプレッドシート等のサービスを利用しています。これにより、お問い合わせフォームに入力された情報は、同社のサーバーに保管されます。</p>
+      <p>同社のプライバシーに関する方針については、Googleプライバシーポリシー(<a class="ext" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>)をご参照ください。</p>
+      <p>業務委託先の選定にあたっては、個人情報の安全管理が適切に行われるよう、十分な注意を払って選定し、必要に応じて契約上の措置を講じてまいります。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">07</span><span class="ch-title">ご本人による開示・訂正・削除等のご請求</span></h2>
+      <p>ご本人(またはその代理人)から、ご自身の個人情報について、開示、訂正、追加、削除、利用停止、第三者提供の停止のご請求があった場合、当社は、法令の定めに従い、合理的な期間内に対応いたします。</p>
+      <p>ご請求の方法、必要書類等につきましては、下記の窓口までお問い合わせください。</p>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">08</span><span class="ch-title">安全管理措置</span></h2>
+      <p>当社は、取得した個人情報の漏えい、滅失、毀損の防止その他の安全管理のために、必要かつ適切な措置を講じます。</p>
+      <ul>
+        <li>アクセス可能な担当者を必要最小限に限定する</li>
+        <li>パスワード等による適切なアクセス管理を行う</li>
+        <li>業務委託先(Google等)の適切な選定および監督を行う</li>
+        <li>職員に対する個人情報保護に関する教育を継続的に実施する</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">09</span><span class="ch-title">お問い合わせ窓口</span></h2>
+      <p>本ポリシーに関するご質問、ご本人による個人情報のご請求、その他のお問い合わせは、下記の窓口までお願いいたします。</p>
+      <div class="contact-box">
+        <b>有限会社タウンボイス(グリーンホーム)</b>
+        <div class="row">個人情報保護管理者:代表者</div>
+        <div class="row">所在地:三重県桑名市矢田413番地1</div>
+        <div class="row">電話:<a href="tel:0594240760">0594-24-0760</a>(9:00–18:00)</div>
+      </div>
+    </article>
+
+    <article>
+      <h2><span class="ch-num">10</span><span class="ch-title">本ポリシーの改定について</span></h2>
+      <p>当社は、法令の改正、当社サービスの変更、その他の必要に応じて、本ポリシーを改定することがあります。改定後のプライバシーポリシーは、本サイトに掲載した時点から効力を生じるものとします。</p>
+      <p>重要な変更がある場合には、本サイト上で適切な方法によりご案内いたします。</p>
+    </article>
+
+    <p class="enacted">制定日:2026年5月10日</p>
+
+    <div class="back-link">
+      <a href="index.html">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+        トップページへ戻る
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="col">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:18px">
+        <span class="signboard" style="background:#fff; color:var(--green-900); border-color:#fff; box-shadow: 0 4px 14px rgba(74, 135, 114, 0.18), 0 2px 4px rgba(107, 74, 48, 0.08)">
+          <span class="top" style="color:var(--green-800)">有料老人ホーム</span>
+          グリーンホーム
+        </span>
+      </div>
+      <p>住み慣れたまちで、いつもどおりの毎日を。<br/>三重県桑名市の住宅型有料老人ホーム。</p>
+    </div>
+    <div class="col">
+      <h5>連絡先</h5>
+      <p>
+        〒511-0901<br/>
+        三重県桑名市矢田413番地1<br/><br/>
+        TEL <b style="color:#fff">0594-24-0760</b><br/>
+        FAX 0594-24-0884
+      </p>
+    </div>
+    <div class="col">
+      <h5>サイト案内</h5>
+      <ul>
+        <li><a href="index.html#features">グリーンホームの特徴</a></li>
+        <li><a href="index.html#service">サービス内容</a></li>
+        <li><a href="index.html#related">関連サービス</a></li>
+        <li><a href="index.html#price">ご利用料金</a></li>
+        <li><a href="index.html#flow">ご相談の流れ</a></li>
+        <li><a href="index.html#company">会社概要</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© 2011–2026 有限会社タウンボイス. All rights reserved.</span>
+      <span>運営: 有限会社タウンボイス / グリーンホーム</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('nav.primary a').forEach(a=>{
+    a.addEventListener('click', ()=>document.querySelector('nav.primary').classList.remove('open'));
+  });
+</script>
+</body>
+</html>
