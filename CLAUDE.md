@@ -25,10 +25,9 @@
 - `index-a.html` / `index-b.html` / `compare.html` / `color-compare.html` / `design-canvas.jsx` は比較検討用の下書きで、公開サイトには含めていない。
 - 取り込みは claude_design MCP（`DesignSync` ツール）経由。`get_file` は1ファイルあたり256KiBの上限があるため、それを超える画像は取り込み時に途中で切れて壊れる。
 
-## 既知の未解決事項
+## 写真について
 
-- **写真4枚が未取り込み**: `dining.jpeg` / `exterior-front.jpeg` / `exterior-side.jpeg` / `sign-streetview.jpeg` は元ファイルが256KiBを超えており、MCP経由では壊れたファイルしか取得できなかったため未配置。`index.html` 側は該当 `<img>` タグを残してあるので、画像を用意し次第 `public/assets/photos/` に同名で置けば表示される。入手方法は元写真（iPhone撮影、Exifあり）を持っている人から直接もらうか、Claude Designのプロジェクト画面からブラウザで個別にダウンロードする。
-- 取得済みの `corridor.jpeg`・`room.jpeg` は256KiB未満だったため正常。
+- 6枚とも配置済み(`corridor` / `room` はClaude Designから直接取得。`dining` / `exterior-front` / `exterior-side` / `sign-streetview` はMCPの256KiB上限で壊れたため、たかあきさんから提供されたiPhone撮影の原本をPillowでリサイズ(最大幅1600px・quality82)して配置)。
 
 ## デプロイ（運用ルール）
 
