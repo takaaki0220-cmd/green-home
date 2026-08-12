@@ -7,7 +7,8 @@
 - **UI**: `public/index.html`（トップページ）・`public/privacy.html`（プライバシーポリシー）。バニラHTML/CSS、ビルド不要
 - **画像**: `public/assets/photos/`
 - **ホスティング**: Cloudflare Workers（Static Assets として `public/` を配信。Pages ではない）
-  - 公開URL: `https://green-home.tkak2-studio.workers.dev`（Cloudflare連携後に確定）
+  - 正式URL: `https://greenhome-kuwana.com`（カスタムドメイン、Cloudflare Registrarで取得・接続済み）
+  - workers.dev URL: `https://green-home.tkak2-studio.workers.dev`（引き続き有効、外部への案内は正式URLを使う）
 - **Cloudflare アカウント**: `tkak2-studio` / **GitHub**: `takaaki0220-cmd/green-home`
 
 ## 主要ファイル
@@ -44,7 +45,7 @@
 
 - 調査・確認の依頼では修正せず、調査結果の報告のみ。修正は指示があってから。
 - 変更は最小限。指示範囲外のリファクタリング・整形はしない。
-- push は本番反映につながる操作として扱う。実行前に「差分レビュー → 秘密情報チェック → ビルド確認」を行い、結果を見せて OK をもらってから push する。
+- push は本番反映につながる操作として扱う。コード実装後に「差分レビュー → 秘密情報チェック → ビルド確認」を行い、すべて通れば確認を挟まず `main` へ push して自動デプロイする。初回連携が未設定なら設定するか一度確認し、完了後は公開URLをリンクで報告する。
 - 秘密情報(APIキー・トークン・.envの中身)を表示・保存しない。
 - 作業終了時はリポジトリ直下の HANDOFF.md に引き継ぎを書く(やったこと / いまの状態 / 次の一歩 / 動作確認方法)。
 - ローカル(Mac)のセッションでは ~/.agents/skills/ の共通スキルにも従う。
