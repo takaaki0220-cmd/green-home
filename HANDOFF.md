@@ -12,9 +12,10 @@
 
 - 作業対象: `/Users/takaaki/Development/green-home`
 - 本番URL: https://greenhome-kuwana.com/
-- 本番反映: この変更を `main` にpush後、Workers Buildsの完了を確認する
+- 本番反映: 完了（commit `2b820a9`、Workers Builds反映済み）
 - Googleビジネスプロフィール: 電話認証待ち
 - Search Console: 所有権確認・サイトマップ送信の状態は未確認
+- 公開URLのSEO情報: title / canonical / robots / LocalBusiness JSON-LD / sitemap / 主要画像を本番で確認済み
 
 ## 次の一歩
 
