@@ -1,6 +1,6 @@
 # DEPLOY.md — デプロイ手順(GitHub 自動デプロイ運用)
 
-役割分担: **コーディング = Claude Code(web/ローカル)**、**デプロイ = GitHub 連携の自動ビルド(Workers Builds)**。
+役割分担: **実装・検証 = Codex / Claude Code（利用環境に応じて選択）**、**デプロイ = GitHub 連携の自動ビルド(Workers Builds)**。
 背景・方針は `CLAUDE.md` の「デプロイ(運用ルール)」を参照。
 
 ## 初回セットアップ(完了済み・2026-07)
